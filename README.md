@@ -1,6 +1,6 @@
 Hi there! 🙋‍♂️
 
-I'm Dafe, a software engineer based in Winchester, UK.
+I'm Dafe, a software engineer based in England, UK.
 
 I'm currently pursuing a BSc (Hons) in Software Engineering, but I’ve already earned various certifications in the field, including a Professional Diploma in Software Engineering. My passion lies in AI and Machine Learning, and I’m excited about the limitless possibilities these technologies will bring in the coming years.
 
